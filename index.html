@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С Днём Рождения, Папа</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Three.js Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <span class="nav-logo">С Днём Рождения</span>
+            <div class="nav-links">
+                <a href="#hero" class="nav-link">Главная</a>
+                <a href="#about" class="nav-link">О папе</a>
+                <a href="#gallery" class="nav-link">Моменты</a>
+                <a href="#video" class="nav-link">Видео</a>
+                <a href="#letter" class="nav-link">Письмо</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-ornament hero-ornament--top"></div>
+            <p class="hero-subtitle reveal">Поздравляем самого лучшего</p>
+            <h1 class="hero-title reveal">
+                <span class="hero-title-line reveal">Дорогой</span>
+                <span class="hero-title-line hero-title-line--accent reveal">Папа</span>
+            </h1>
+            <p class="hero-date reveal">С Днём Рождения</p>
+            <div class="hero-divider reveal"></div>
+            <p class="hero-tagline reveal">Человек, который научил нас мечтать и добиваться</p>
+            <div class="scroll-indicator reveal">
+                <span>Листайте вниз</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">О нашем герое</span>
+                <h2 class="section-title">Человек, на которого<br>мы равняемся</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-card reveal">
+                    <div class="about-card-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M24 4L28 16H40L30 24L34 36L24 28L14 36L18 24L8 16H20L24 4Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="about-card-title">Мудрость</h3>
+                    <p class="about-card-text">Каждый твой совет — как книга, которую перечитываешь снова и снова. Ты научил нас видеть главное.</p>
+                </div>
+                <div class="about-card reveal">
+                    <div class="about-card-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M24 12V24L32 28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="about-card-title">Терпение</h3>
+                    <p class="about-card-text">Ты всегда находил время, чтобы выслушать, поддержать и направить. Безграничное терпение — твой дар.</p>
+                </div>
+                <div class="about-card reveal">
+                    <div class="about-card-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M24 42C24 42 6 30 6 18C6 11.373 11.373 6 18 6C21.5 6 24 8 24 8C24 8 26.5 6 30 6C36.627 6 42 11.373 42 18C42 30 24 42 24 42Z" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <h3 class="about-card-title">Сила</h3>
+                    <p class="about-card-text">Не физическая, а сила духа. Ты наш пример стойкости, целеустремлённости и мужества перед лицом любых трудностей.</p>
+                </div>
+                <div class="about-card reveal">
+                    <div class="about-card-icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M24 6L42 18V42H6V18L24 6Z" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M18 42V28H30V42" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <h3 class="about-card-title">Надёжность</h3>
+                    <p class="about-card-text">Ты — наш фундамент. Камень, на котором стоит наша семья. Рядом с тобой всё кажется возможным.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Бесценные мгновения</span>
+                <h2 class="section-title">Коллекция<br>теплых воспоминаний</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="gallery-grid">
+                <!-- Замени src на свои фотографии -->
+                <div class="gallery-item gallery-item--large reveal">
+                    <div class="gallery-item-inner">
+                        <img src="assets/images/photo1.jpg" alt="Семейное фото" loading="lazy">
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-caption">Семья — это всё</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item reveal">
+                    <div class="gallery-item-inner">
+                        <img src="assets/images/photo2.jpg" alt="Папа" loading="lazy">
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-caption">Наш герой</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item reveal">
+                    <div class="gallery-item-inner">
+                        <img src="assets/images/photo3.jpg" alt="Вместе" loading="lazy">
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-caption">Лучшие моменты</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item reveal">
+                    <div class="gallery-item-inner">
+                        <img src="assets/images/photo4.jpg" alt="Праздник" loading="lazy">
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-caption">Праздник с папой</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item--wide reveal">
+                    <div class="gallery-item-inner">
+                        <img src="assets/images/photo5.jpg" alt="Папа и дети" loading="lazy">
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-caption">Навсегда в наших сердцах</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item reveal">
+                    <div class="gallery-item-inner">
+                        <img src="assets/images/photo6.jpg" alt="Мудрость" loading="lazy">
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-caption">Мудрость и доброта</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section" id="video">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Видеопоздравления</span>
+                <h2 class="section-title">Живые голоса<br>любимых людей</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="video-grid">
+                <div class="video-card reveal">
+                    <div class="video-card-wrapper">
+                        <video class="video-card-video" preload="metadata" poster="assets/images/video-poster1.jpg">
+                            <source src="assets/videos/video1.mp4" type="video/mp4">
+                        </video>
+                        <button class="video-card-play" aria-label="Воспроизвести">
+                            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M8 5V19L19 12L8 5Z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <p class="video-card-title">От всей семьи</p>
+                </div>
+                <div class="video-card reveal">
+                    <div class="video-card-wrapper">
+                        <video class="video-card-video" preload="metadata" poster="assets/images/video-poster2.jpg">
+                            <source src="assets/videos/video2.mp4" type="video/mp4">
+                        </video>
+                        <button class="video-card-play" aria-label="Воспроизвести">
+                            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M8 5V19L19 12L8 5Z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <p class="video-card-title">Сюрприз от внуков</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Letter Section -->
+    <section class="letter" id="letter">
+        <div class="container">
+            <div class="letter-wrapper reveal">
+                <div class="letter-ornament letter-ornament--left"></div>
+                <div class="letter-content">
+                    <span class="letter-label">Личное письмо</span>
+                    <h2 class="letter-title">Дорогой Папа,</h2>
+                    <div class="letter-body">
+                        <p>В этот особенный день мы хотим сказать тебе то, что не всегда успеваем произнести в обычной суете жизни.</p>
+                        <p>Спасибо за каждое утро, когда ты вставал раньше нас, чтобы всё было готово. За каждую бессонную ночь, проведённую у нашей кроватки. За каждый совет, данный с улыбкой. За каждое «всё будет хорошо», которое всегда оказывалось правдой.</p>
+                        <p>Ты — наш компас в этом мире. Ты показал нам, что значит быть человеком — не на словах, а на деле. Твоя доброта, сила и мудрость — это то, что мы несём через всю жизнь как самый ценный дар.</p>
+                        <p>Мы гордимся тем, что ты наш отец. Каждый день. Без исключений.</p>
+                        <p class="letter-body--emphasis">С бесконечной любовью и уважением,<br>Твоя семья</p>
+                    </div>
+                    <div class="letter-signature">
+                        <span>С любовью, навсегда и всегда</span>
+                    </div>
+                </div>
+                <div class="letter-ornament letter-ornament--right"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wishes Section -->
+    <section class="wishes" id="wishes">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Пожелания</span>
+                <h2 class="section-title">От всего сердца</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="wishes-grid">
+                <div class="wish-card reveal">
+                    <div class="wish-card-number">01</div>
+                    <p class="wish-card-text">Крепкого здоровья на долгие-долгие годы. Пусть каждый день приносит радость и бодрость.</p>
+                </div>
+                <div class="wish-card reveal">
+                    <div class="wish-card-number">02</div>
+                    <p class="wish-card-text">Пусть все мечты, которые ты откладывал «на потом», наконец станут реальностью. Ты этого заслуживаешь.</p>
+                </div>
+                <div class="wish-card reveal">
+                    <div class="wish-card-number">03</div>
+                    <p class="wish-card-text">Пусть рядом всегда будут те, кто дорог. А мы постараемся быть такими же замечательными, как ты.</p>
+                </div>
+                <div class="wish-card reveal">
+                    <div class="wish-card-number">04</div>
+                    <p class="wish-card-text">Мира, уюта и тепла в доме. Пусть жизнь будет полна приятных сюрпризов и счастливых моментов.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content reveal">
+                <div class="footer-ornament"></div>
+                <p class="footer-text">Создано с бесконечной любовью</p>
+                <p class="footer-year">2026</p>
+                <div class="footer-divider"></div>
+                <p class="footer-final">Папа, мы тебя любим ❤</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
